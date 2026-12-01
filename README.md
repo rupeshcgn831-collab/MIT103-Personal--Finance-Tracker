@@ -34,3 +34,5 @@ This is a student demonstration project. Do not use real financial records or pa
 
 ## Author
 Rupesh chaulagain
+
+#This project was tested using synthetic sample transcation data in google colab.
